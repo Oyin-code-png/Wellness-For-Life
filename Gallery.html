@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Gallery</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="violet"  class="pk">
+	<nav class="nav2" id="mynav">
+            <a href="index.html">Home</a>
+            <a href="edited diet.html">Health and Diet</a>
+            <a href="Edited Exercise.html">Exercise</a>
+            <a href="Edited Cuisine.html">Cuisine</a>
+            <a href="Forms2.html">Contact</a>
+            <a href="Gallery.html">Gallery</a>
+        </nav>
+	<div class="hamburger" onclick="myFunction()">
+		 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <img src="fruit.png" alt="" width="40px"  height="40px"  class="app">
+</svg>
+	<style>
+img:hover
+{
+transform: scale(0.5);
+}
+
+img:hover
+{
+border: solid blueviolet 10px;
+}
+
+img:active
+{
+transform: rotate3d(5, 0, 1, 45deg);
+}
+
+	</style>
+	</div>
+	<table>
+	<tr>
+<td><img src="bowl.jpg" width="420px" height="300px"></td>
+<td><img src="Exercise.jpg" width="420px" height="300px"></td>
+<td><img src="berry.jpg" width="420px" height="300px"></td>
+	</tr>
+	<tr>
+<td><img src="basket.jpg" width="420px" height="300px"></td>
+<td><img src="dinner.jpg" width="420px" height="300px"></td>
+<td><img src="drink.jpg" width="420px" height="300px"></td>
+
+	</tr>
+	<tr>
+<td><img src="mango.jpg" width="420px" height="300px"></td>
+<td><img src="pretty.jpg" width="420px" height="300px"></td>
+<td><img src="pine.jpg" width="420px" height="300px"></td>
+
+	</tr>
+
+	<tr>
+<td><img src="fish.jpg" width="420px" height="300px"></td>
+<td><img src="Grandma.jpg" width="420px" height="300px"></td>
+<td><img src="egg.jpg" width="420px" height="300px"></td>
+
+	</tr>
+	</table>
+<script>
+		function myFunction() {
+			var nav = document.getElementById("mynav")
+			nav.classList.toggle("open");
+
+			
+		}
+		
+	</script>
+</body>
+</html>

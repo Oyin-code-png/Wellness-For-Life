@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Healthy Living</title>
+    <link rel="icon" type="image/x-icon" href="fruit.png">
+</head>
+<style>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lavender;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+.hamburger {
+    cursor: pointer;
+}
+
+.nav2 {
+    display: none;
+}
+
+.nav2.open {
+    display: block;
+}
+
+.nav2 a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 1em;
+    border-bottom: 1px solid #333;
+}
+
+.nav2 a:hover {
+    background-color: #444;
+}
+
+.sidebar {
+    background-color: lightpink;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-container {
+    margin-bottom: 1em;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.video-container {
+    margin-bottom: 1em;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+}
+
+.container {
+    padding: 1em;
+}
+
+h1 {
+    color: green;
+}
+
+h3 {
+    color: #cc0066;
+}
+
+ol {
+    color: darkblue;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1em;
+}
+
+@media (min-width: 768px) {
+    main {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 20%;
+        height: 100vh;
+    }
+
+    .container {
+        width: 80%;
+        padding: 2em;
+    }
+
+    .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 100%;
+        padding: 1em;
+    }
+
+    .container {
+        width: 100%;
+        padding: 1em;
+    }
+
+    .image-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+}</style>
+<body>
+    <header>
+        <div class="hamburger" onclick="myFunction()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+                <img src="A icon.png" alt="" width="70px" height="70px">
+            </svg>
+        </div>
+        <nav class="nav2" id="mynav">
+            <a href="index.html">Home</a>
+            <a href="edited diet.html">Health and Diet</a>
+            <a href="Edited Exercise.html">Exercise</a>
+            <a href="Edited Cuisine.html">Cuisine</a>
+            <a href="Forms2.html">Contact</a>
+            <a href="Gallery.html">Gallery</a>
+        </nav>
+    </header>
+    <main>
+        <div class="sidebar">
+            <div class="image-container">
+                <img src="orange.jpg" alt="Orange">
+            </div>
+            <div class="video-container">
+                <video controls>
+                    <source src="Fruits.mp4" type="video/mp4">
+                    <source src="Fruits.mp4" type="video/ogg">
+                </video>
+            </div>
+        </div>
+        <div class="container">
+            <h1>HEALTHY LIVING</h1>
+            <h3>How to get healthy</h3>
+            <p>All humans have to eat food for the growth and maintenance of a healthy body, but we have different nutrition requirements as infants, children (kids), teenagers, young adults, adults, and seniors.</p>
+            <ol>
+                <li>Practice Balanced Diet Habits.</li>
+                <li>Exercise Regularly.</li>
+                <li>Get Enough Sleep.</li>
+                <li>Avoid Smoking and Excessive Alcohol Consumption.</li>
+                <li>Maintain Mental Health.</li>
+                <li>Maintain Body Hygiene.</li>
+                <li>Drink Enough Water.</li>
+            </ol>
+            <div class="image-grid">
+                <div class="image-container">
+                    <img src="child.jpg" alt="Child">
+                </div>
+                <div class="image-container">
+                    <img src="Fitness.jpg" alt="Fine">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function myFunction() {
+            var nav = document.getElementById("mynav")
+            nav.classList.toggle("open");
+        }
+    </script>
+</body>
+</html>

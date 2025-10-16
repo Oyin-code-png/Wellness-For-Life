@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="Form icon.png">
+  <title>Contact Form</title>
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: lightgreen;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ===== NAVIGATION ===== */
+    nav.nav2 {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: rgba(255, 255, 255, 0.5);
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav.nav2 a {
+      text-decoration: none;
+      font-family: cursive;
+      color: purple;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav.nav2 a:hover {
+      color: darkgreen;
+    }
+
+    /* ===== HAMBURGER ===== */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      z-index: 1100;
+    }
+
+    .hamburger img {
+      width: 40px;
+      height: 40px;
+    }
+
+    /* ===== HEADER ===== */
+    .avatar {
+      display: block;
+      margin: 30px auto 10px auto;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .U5 {
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      color: darkgreen;
+      margin-top: 10px;
+    }
+
+    h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    /* ===== FORM ===== */
+    form {
+      background: rgba(255, 255, 255, 0.8);
+      max-width: 600px;
+      margin: 0 auto 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 15px;
+      color: black;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid gray;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      background-color: green;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: darkgreen;
+    }
+
+    /* ===== MEDIA QUERIES ===== */
+    @media (max-width: 1024px) {
+      .U5 {
+        font-size: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      nav.nav2 {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 20px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+      }
+
+      nav.nav2.open {
+        display: flex;
+      }
+
+      nav.nav2 a {
+        color: black;
+        font-size: 16px;
+        margin: 10px 0;
+      }
+
+      .U5 {
+        font-size: 26px;
+        margin-top: 80px;
+      }
+
+      .avatar {
+        width: 180px;
+        height: 180px;
+      }
+
+      form {
+        width: 90%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .U5 {
+        font-size: 24px;
+      }
+
+      form {
+        padding: 15px;
+      }
+
+      input, select {
+        font-size: 14px;
+      }
+
+      button {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== HAMBURGER ICON ===== -->
+  <div class="hamburger" onclick="myFunction()">
+    <img src="Form icon.png" alt="Menu Icon">
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav2" id="mynav">
+    <a href="index.html">Home</a>
+    <a href="edited diet.html">Health and Diet</a>
+    <a href="Edited Exercise.html">Exercise</a>
+    <a href="Edited Cuisine.html">Cuisine</a>
+    <a href="Forms2.html">Contact</a>
+    <a href="Gallery.html">Gallery</a>
+  </nav>
+
+  <!-- ===== HEADER IMAGE AND TITLE ===== -->
+  <img src="Cup.jpg" alt="Avatar" class="avatar">
+  <div class="U5">LOGIN</div>
+  <h3>Fill out the form carefully to login</h3>
+
+  <!-- ===== FORM SECTION ===== -->
+  <form>
+    <label>Name</label>
+    <input type="text" name="Name" placeholder="Full name" required>
+
+    <label>Date of Birth</label>
+    <input type="date" name="date">
+
+    <label>Address</label>
+    <input type="text" name="address" placeholder="Full home address" required>
+
+    <label>Contact Number</label>
+    <input type="tel" name="pnumber" placeholder="+234*********">
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="forms123@email.com">
+
+    <label>Occupation</label>
+    <input type="text" name="occupation" placeholder="Specify">
+
+    <label>Age</label>
+    <input type="number" name="Age" placeholder="18 years and above">
+
+    <label>Gender</label>
+    <div>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <label>Religion</label>
+    <input type="text" name="religion">
+
+    <label>Country</label>
+    <select>
+      <option>Select a Country</option>
+      <option>Afghanistan</option>
+      <option>Argentina</option>
+      <option>Australia</option>
+      <option>Brazil</option>
+      <option>Canada</option>
+      <option>China</option>
+      <option>France</option>
+      <option>Germany</option>
+      <option>India</option>
+      <option>Italy</option>
+      <option>Japan</option>
+      <option>Nigeria</option>
+      <option>United Kingdom</option>
+      <option>United States of America</option>
+      <option>Others</option>
+    </select>
+
+    <label>Weight (kg)</label>
+    <input type="number" name="Weight" placeholder="Enter weight" required>
+
+    <label>Height (inches)</label>
+    <input type="number" name="Height" placeholder="Enter height" required>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    function myFunction() {
+      const nav = document.getElementById("mynav");
+      nav.classList.toggle("open");
+    }
+  </script>
+</body>
+</html>

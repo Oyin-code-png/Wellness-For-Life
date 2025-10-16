@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="icon" type="image/x-icon" href="Fruits.jpg">
+	<title>Health</title>
+</head>
+<style>
+	*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+	}
+
+	.contain{
+display: flex;
+height: 100vh;
+overflow: hidden;
+	}
+
+
+.image-side img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+
+.image-side{
+flex: 2;
+}
+
+
+.text-side{
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding: 2rem;
+background-color: #f8f8f8;
+}
+
+</style>
+<body>
+	<div class="hamburger" onclick="myFunction()">
+		 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <img src="M icon.png" alt="" width="30px"  height="40px" class="Ap">
+</svg>
+	</div>
+	<nav class="nav2" id="mynav">
+		<a href="index.html">Home</a>
+    <a href="edited diet.html">Health and Diet</a>
+   <a href="Edited Exercise.html">Exercise</a>
+	<a href="Edited Cuisine.html">Cuisine</a>
+	<a href="Forms2.html">Contact</a>
+	<a href="Gallery.html">Gallery</a>
+</nav>
+<div class="contain">
+	<div class="image-side"><img src="health 1.JPG"></div>
+	<div class="text-side">
+		<div  class="u0">
+		<h2>Healthy Eating</h2>
+	<h4>The key to long life</h4>
+<a href="Edited Ads.html" class="ko">Read More</a>
+</div>
+	</div>
+	</div>
+	<script>
+		function myFunction() {
+			var nav = document.getElementById("mynav")
+			nav.classList.toggle("open");
+
+			
+		}
+		
+	</script>
+</body>
+</html>

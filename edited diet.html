@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diet</title>
+  <link rel="icon" type="image/x-icon" href="berry.jpg">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ---------- NAV ---------- */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      position: fixed;
+      right: 20px;
+      top: 20px;
+      z-index: 100;
+    }
+
+     nav.nav2 {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background-color: #fff;
+      padding: 15px 0;
+      flex-wrap: wrap;
+      transition: all 0.3s ease;
+    }
+
+    nav.nav2 a {
+      text-decoration: none;
+      font-family: Bradley Hand ITC;
+      font-weight: bold;
+      color:  purple;
+    }
+nav.nav2 a:hover {
+      color: yellowgreen;
+    }
+    /* Hide menu for mobile */
+    @media (max-width: 700px) {
+      nav.nav2 {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background-color: #f5f5f5;
+      }
+      nav.nav2.open {
+        display: flex;
+      }
+      .hamburger {
+        display: block;
+      }
+    }
+
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .responsive-picture {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .put {
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      font-size: 2rem;
+      font-family: "Bradley Hand ITC", cursive;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .lk {
+      font-family: "Informal Roman", cursive;
+      font-weight: bold;
+      color: orange;
+    }
+
+    /* ---------- CONTENT SECTION ---------- */
+    .ye {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .ye div {
+      max-width: 450px;
+    }
+
+    #ae {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .ip, .il {
+      font-size: 1.3rem;
+      color: orange;
+      font-family: Forte, cursive;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .ik, .id {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #333;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .put {
+        font-size: 1.5rem;
+        width: 90%;
+      }
+      .ye {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hamburger" onclick="myFunction()">
+    <img src="Diet icon.png" alt="menu" width="40" height="40">
+  </div>
+
+	<nav class="nav2" id="mynav">
+		<a href="index.html">Home</a>
+    <a href="edited diet.html">Health and Diet</a>
+   <a href="Edited Exercise.html">Exercise</a>
+	<a href="Edited Cuisine.html">Cuisine</a>
+	<a href="Forms2.html">Contact</a>
+	<a href="Gallery.html">Gallery</a>
+</nav>
+
+  <div class="hero">
+    <img src="brocoli.jpg" alt="brocoli" class="responsive-picture">
+    <div class="put">
+      <p>Feel the Joy of diet food,<br><span class="lk">With yumminess!</span></p>
+    </div>
+  </div>
+
+  <div class="ye">
+    <div id="left">
+      <img src="Peas.jpg" id="ae" alt="peas">
+      <p class="ip">Mediterranean Chickpea Wrap</p>
+      <p class="ik">
+        Ingredients: ½ cup canned chickpeas, rinsed<br>
+        1 tbsp olive oil<br>
+        1 small whole wheat wrap<br>
+        Chopped tomato, cucumber, red onion, hummus<br><br>
+        <strong>Instructions:</strong><br>
+        Mash chickpeas with olive oil. Spread hummus on wrap, add veggies and mashed chickpeas. Roll up and enjoy.<br><br>
+        <strong>Benefits:</strong><br>
+        Hydrating and supports digestion<br>
+        Vinegar can aid blood sugar control<br>
+        Sesame seeds add healthy fats and calcium
+      </p>
+    </div>
+
+    <div id="right">
+      <img src="Mexican.jpg" id="ae" alt="mexican">
+      <p class="il">Mexican Black Bean Soup</p>
+      <p class="id">
+        Ingredients:<br>
+        1 can black beans<br>
+        1 cup veggie broth<br>
+        1 clove garlic, minced<br>
+        ½ tsp cumin<br>
+        Lime juice<br><br>
+        <strong>Instructions:</strong><br>
+        Blend everything until smooth. Heat in a pot for 5 minutes. Squeeze lime juice on top to serve.<br><br>
+        <strong>Benefits:</strong><br>
+        Helps regulate blood sugar<br>
+        Supports muscle repair and energy levels<br>
+        Great for vegetarians needing iron and protein.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function myFunction() {
+      document.getElementById("mynav").classList.toggle("open");
+    }
+  </script>
+</body>
+</html>

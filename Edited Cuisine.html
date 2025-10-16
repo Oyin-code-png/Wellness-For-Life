@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="basket.jpg">
+  <title>Cuisine</title>
+
+  <style>
+    /* ===== GLOBAL ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100%;
+      background-color: yellowgreen;
+      overflow-x: hidden;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* ===== NAVIGATION ===== */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1100;
+    }
+
+    .hamburger img {
+      width: 40px;
+      height: 40px;
+    }
+
+    nav.nav2 {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: rgba(255, 255, 255, 0.4);
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav.nav2 a {
+      text-decoration: none;
+      font-family: cursive;
+      color: purple;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    nav.nav2 a:hover {
+      color: darkred;
+    }
+
+    /* ===== HEADER IMAGE ===== */
+    .op img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    .li1 {
+      font-family: "Bradley Hand ITC", cursive;
+      font-size: 42px;
+      color: black;
+      text-align: center;
+      margin: 30px 10px;
+    }
+
+    .pw3 {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .pw3 img {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .pw1 {
+      font-size: 18px;
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .pw2 {
+      font-size: 18px;
+      padding: 20px;
+      max-width: 900px;
+      margin: 20px auto;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+    }
+
+    /* ===== MEDIA QUERIES ===== */
+    @media (max-width: 1024px) {
+      .li1 {
+        font-size: 36px;
+      }
+      .pw1, .pw2 {
+        font-size: 17px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      nav.nav2 {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.8);
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 20px 0;
+      }
+
+      nav.nav2.open {
+        display: flex;
+      }
+
+      nav.nav2 a {
+        color: black;
+        font-size: 16px;
+      }
+
+      .li1 {
+        font-size: 28px;
+      }
+
+      .pw1, .pw2 {
+        font-size: 16px;
+        padding: 15px;
+      }
+
+      .pw3 img {
+        max-width: 250px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .li1 {
+        font-size: 22px;
+      }
+
+      .pw1, .pw2 {
+        font-size: 15px;
+      }
+
+      .pw3 img {
+        max-width: 220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== HAMBURGER ===== -->
+  <div class="hamburger" onclick="myFunction()">
+    <img src="Spag icon.png" alt="Menu Icon">
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav2" id="mynav">
+    <a href="index.html">Home</a>
+    <a href="edited diet.html">Health and Diet</a>
+    <a href="Edited Exercise.html">Exercise</a>
+    <a href="Edited Cuisine.html">Cuisine</a>
+    <a href="Forms2.html">Contact</a>
+    <a href="Gallery.html">Gallery</a>
+  </nav>
+
+  <!-- ===== HEADER IMAGE ===== -->
+  <div class="op">
+    <img src="Garlic.jpg" alt="Garlic header image">
+  </div>
+
+  <!-- ===== TITLE ===== -->
+  <div class="li1">
+    <strong><i>One of the best Italian Cuisines: Tagliatelle al Ragù alla Bolognese</i></strong>
+  </div>
+
+  <!-- ===== IMAGE ===== -->
+  <div class="pw3">
+    <img src="Pasta.jpg" alt="Pasta dish">
+  </div>
+
+  <!-- ===== CONTENT ===== -->
+  <div class="pw1">
+    <strong>Ingredients:</strong><br><br>
+    <b>For the Ragù (Meat Sauce):</b><br><br>
+    2 tbsp olive oil<br>
+    1 small onion, finely chopped<br>
+    1 carrot, finely chopped<br>
+    1 celery stalk, finely chopped<br>
+    300g (10 oz) ground beef (80% lean)<br>
+    150g (5 oz) ground pork (or pancetta)<br>
+    1/2 cup dry white wine<br>
+    1 cup whole milk<br>
+    400g (14 oz) canned San Marzano tomatoes, crushed<br>
+    1/2 cup beef broth (optional)<br>
+    Salt & black pepper to taste<br>
+    A pinch of nutmeg (optional)<br><br>
+
+    <b>For the Pasta:</b><br><br>
+    400g (14 oz) fresh tagliatelle (or pappardelle)<br>
+    Salt for boiling water<br><br>
+
+    <b>For Garnish:</b><br><br>
+    Freshly grated Parmigiano-Reggiano cheese.
+  </div>
+
+  <div class="pw2">
+    <strong>Instructions:</strong><br><br>
+    1. <b>Sauté the Vegetables:</b> Heat olive oil in a large pot over medium heat. Add onion, carrot, and celery. Sauté until soft (about 5–7 minutes).<br><br>
+    2. <b>Cook the Meat:</b> Add ground beef and pork, breaking it up with a wooden spoon. Cook until browned (10 minutes).<br><br>
+    3. <b>Deglaze with Wine:</b> Pour in the white wine and let it evaporate (3–5 minutes).<br><br>
+    4. <b>Add Milk & Tomatoes:</b> Stir in the milk and let it absorb for 5 minutes. Add crushed tomatoes, salt, pepper, and a pinch of nutmeg.<br><br>
+    5. <b>Slow Simmer:</b> Reduce heat to low and let the sauce simmer for at least 2 hours (the longer, the better). Add beef broth if it gets too dry.<br><br>
+    6. <b>Cook the Pasta:</b> Boil salted water and cook the tagliatelle until al dente. Drain and mix with the ragù.<br><br>
+    7. <b>Serve & Enjoy:</b> Top with Parmigiano-Reggiano and serve immediately.
+  </div>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    function myFunction() {
+      var nav = document.getElementById("mynav");
+      nav.classList.toggle("open");
+    }
+  </script>
+</body>
+</html>

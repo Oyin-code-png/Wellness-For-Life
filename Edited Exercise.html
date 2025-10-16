@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise</title>
+  <link rel="icon" type="image/x-icon" href="Logo - Copy.png">
+
+  <style>
+    /* ===== GLOBAL ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-image: url('Man.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      min-height: 100vh;
+    }
+
+    /* ===== NAVIGATION ===== */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+    }
+
+    .hamburger img {
+      width: 50px;
+      height: 50px;
+    }
+
+    nav.nav2 {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.6);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+      flex-wrap: wrap;
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    nav.nav2 a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    nav.nav2 a:hover {
+      color: pink;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    
+    .d1 {
+      position: fixed;
+      top: 160px;
+      width: 100%;
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .d2 {
+      font-size: 35px;
+      color: white;
+      margin-top: 5px;
+    }
+
+    /* ===== FIXED IMAGES ===== */
+    .PI2 img,
+    .opp img {
+      width: 300px;
+      height: auto;
+      max-width: 100%;
+      height: 400px;
+    }
+
+    .PI2 {
+      position: fixed;
+      left: 90px;
+      bottom: 30px;
+    }
+
+    .opp {
+      position: fixed;
+      right: 80px;
+      bottom: 10px;
+    }
+
+    /* ===== TEXT ===== */
+    .A1 {
+      color: pink;
+      font-size: 13px;
+      font-family: "Lucida Calligraphy", cursive;
+      position: fixed;
+      bottom: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      line-height: 1.5;
+      max-width: 90%;
+    }
+
+    /* ===== MEDIA QUERIES ===== */
+    @media (max-width: 1024px) {
+      .PI2,
+      .opp {
+        position: static;
+        display: block;
+        margin: 20px auto;
+        text-align: center;
+      }
+
+      .A1 {
+        position: relative;
+       text-align: center;
+       bottom: 0;
+      }
+
+      .d1 {
+        position: static;
+        margin-top: 120px;
+        font-size: 32px;
+      }
+
+   
+    }
+
+    @media (max-width: 600px) {
+      
+      .d1 {
+        font-size: 26px;
+      }
+
+      .d2 {
+        font-size: 18px;
+      }
+
+      .A1 {
+        font-size: 13px;
+        position: relative;
+        text-align: center;
+        bottom: 0px;
+      }
+
+      .PI2 img,
+      .opp img {
+        width: 200px;
+      }
+
+     
+  nav.nav2 {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav.nav2.open {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .hamburger {
+    display: block;
+    position: fixed;
+    top: 30px;
+    left: -60px;
+    z-index: 1100;
+  }
+}
+
+
+
+
+    
+  </style>
+</head>
+
+<body>
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="myFunction()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"></svg>
+    <img src="E icon.png" alt="Menu Icon">
+  </div>
+
+  <!-- Navigation -->
+ 	<nav class="nav2" id="mynav">
+		<a href="index.html">Home</a>
+    <a href="edited diet.html">Health and Diet</a>
+   <a href="Edited Exercise.html">Exercise</a>
+	<a href="Edited Cuisine.html">Cuisine</a>
+	<a href="Forms2.html">Contact</a>
+	<a href="Gallery.html">Gallery</a>
+</nav>
+
+  <!-- Text Section -->
+  <div class="d1">
+    FITNESS
+    <div class="d2">IS HAPPINESS</div>
+  </div>
+
+  <!-- Images -->
+  <div class="PI2">
+    <img src="Blacky.jpg">
+  </div>
+
+  <div class="opp">
+    <img src="Lap.jpg">
+  </div>
+
+  <!-- Quote -->
+  <div class="A1">
+    "Exercise, or physical activity, is any movement that <br>
+    makes your muscles work and burns calories, <br>
+    and it's crucial for maintaining physical and mental health."
+  </div>
+
+   <script>
+    function myFunction() {
+      document.getElementById("mynav").classList.toggle("open");
+    }
+  </script>
+</body>
+</html>
